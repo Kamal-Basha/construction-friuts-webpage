@@ -1,0 +1,13 @@
+section{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 40px;
+    margin-top: 4rem;
+    align-items: center;
+
+}
+
+button_img{
+    max-width: 40px;
+}
